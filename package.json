@@ -1,0 +1,12 @@
+{
+  "name": "technomarket",
+  "version": "1.0.0",
+  "description": "Учебный сайт ТехноМаркет",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
